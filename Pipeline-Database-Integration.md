@@ -3,7 +3,7 @@
 ## Preprocess Steps
 
 * Done in new pipeline
-* All operations except are logged in a database table.
+* All operations are logged in a database table.
 * CZI file to TIF - done on muralis, approx 6 minutes per czi file.
   * Slides table gets updated with status, time and file size of each czi file
   * Slides_czi_to_tif table gets updated with status, time and file size of each tif file
