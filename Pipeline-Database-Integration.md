@@ -6,8 +6,7 @@
 1. Czi files are captured by pipeline and metadata info is placed in database.
 1. Tiff file metadata is captured from czi file and placed in database. Actual width and height of each tif file is captured from the metadata and entered into database.
 1. CZI file to TIF - done on EC2.
-  * Slides table gets updated with status, time and file size of each czi file
-  * Slides_czi_to_tif table gets updated with status, time and file size of each tif file
+1. TIF dir is scanned and file size from dir is compared to width and height in slide_czi_to_tif table.
 1. Set depth to 8 for all images.
 1. Flip, rotate all images.
 1. Linear normalize for counter stain channel, normalize other channels according to new algorithm.
