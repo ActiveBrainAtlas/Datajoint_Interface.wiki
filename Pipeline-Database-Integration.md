@@ -14,7 +14,7 @@
 1. Channels combined into one image for sections.
 1. Scaled down images set available for viewing.
 
-## Alignment process
+## Alignment/Segmenting/Masking process
 1. Done in existing GUI that has been upgraded to Python 3. 
 1. All necessary GUI files and supporting files imported in the new pipeline project.
 1. All files cleaned up of any unnecessary code and ported to Python 3.
