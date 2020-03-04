@@ -9,15 +9,16 @@
   * Thumbnail listing available at: https://activebrainatlas.ucsd.edu/activebrainatlas/image-listing
   * Datajoint populate method working
 * Demos
- * Neuroglancer
- * Admin interface
- * Thumbnail viewer
- * Datajoint populate viewer
+  * Neuroglancer
+  * Admin interface
+  * Thumbnail viewer
+  * Datajoint populate viewer
 * What to do next week
- * Get DK43 further along
- * Get some type of project planning system for the brains. Keep track of what is going on.
- * Refine the datajoint populate methods
- * Get Alex's GUI implemented into the new pipeline.
+  * Get DK43 further along
+  * Get some type of project planning system for the brains. Keep track of what is going on.
+  * Refine the datajoint populate methods
+  * Get Alex's GUI implemented into the new pipeline.
+
 ### 26 Feb, 2020
 * Litao and Ed working on database integration
 * Alex moving GUI scripts into the views area
