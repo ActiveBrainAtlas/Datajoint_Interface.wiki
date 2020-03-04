@@ -19,6 +19,7 @@
   * Refine the datajoint populate methods
   * Clarify what needs to be done manually in terms of masking, ask Beth about this process
   * Get Alex's GUI implemented into the new pipeline.
+  * Combine Alex terminology with help from Beth: https://github.com/ActiveBrainAtlas/Datajoint_Interface/wiki/Description-of-the-manual-processing-for-the-pipeline
 
 ### 26 Feb, 2020
 * Litao and Ed working on database integration
