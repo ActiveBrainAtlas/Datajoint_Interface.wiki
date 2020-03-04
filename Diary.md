@@ -17,6 +17,7 @@
   * Get DK43 further along
   * Get some type of project planning system for the brains. Keep track of what is going on.
   * Refine the datajoint populate methods
+  * Clarify what needs to be done manually in terms of masking, ask Beth about this process
   * Get Alex's GUI implemented into the new pipeline.
 
 ### 26 Feb, 2020
