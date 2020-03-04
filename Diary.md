@@ -5,7 +5,7 @@
 * What was accomplished the past week
   * Web server up and running with neuroglancer https://activebrainatlas.ucsd.edu
   * Birdstore file server in the process of being organized
-  * Admin interface to database available at: https://activebrainatlas.ucsd.edu (ask Ed for login credentials)
+  * Admin interface to database available at: https://activebrainatlas.ucsd.edu/activebrainatlas/admin (ask Ed for login credentials)
   * Thumbnail listing available at: https://activebrainatlas.ucsd.edu/activebrainatlas/image-listing
   * Datajoint populate method working
 * Demos
