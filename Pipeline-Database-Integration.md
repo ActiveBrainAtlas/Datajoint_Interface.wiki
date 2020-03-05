@@ -1,3 +1,20 @@
+## Pipeline Steps (current)
+
+## Preprocess Steps
+
+1. User enters in relevant metadata (slice thickness, resolution, stain)
+2. CZI -> TIFF extraction
+3. Rotate extracted tiffs in 90 degree increments such that rostral goes left, caudal goes right using GUI
+4. Global Intensity Normalization
+5. Section to section alignment script
+6. User corrects erroneous alignments
+7. User creates initial-masks
+8. Masks generation script is run
+9. User corrects erroneous masks
+10. Local Adaptive Intensity Normalization
+11. While-Slice Brain Crop
+12. Brainstem Crop, requires user to specify bounding box
+
 ## Pipeline Steps
 
 ## Preprocess Steps
