@@ -1,3 +1,14 @@
+### 6 Mar 2020
+
+* Split up annotating and viewing -> viewing on web, annotating locally
+* Use atlas as reference to align new brains
+* atlas is a blueprint of the brain, a 3D object
+* take middle section of one brain and compare to atlas middle
+* Annotations: Karal already has code for doing annotations.
+* Test software on muralis, open set of images and draw contours on shapes
+* Annotations works on stacks
+* Get software and test. Neurolucida, talk to Harvey about Brainmaker
+* Masking - Might use boundaries
 ### 4 Mar, 2020
 * Recap
   * Update on filesystem organization
