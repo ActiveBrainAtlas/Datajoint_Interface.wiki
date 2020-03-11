@@ -1,3 +1,12 @@
+### 11 Mar 2020
+* Agenda
+* Recap
+* Setting priorties
+ * Getting existing brains done
+ * Getting existing pipeline working outside of docker for development purposes
+ * Creation of new github project to share between Litao, Sidd and Edward
+ * Separation of tasks for each programmer to get pipeline working with minimal code under python3
+
 ### 6 Mar 2020
 
 * Split up annotating and viewing -> viewing on web, annotating locally
