@@ -7,7 +7,8 @@
 * Using Neuroglancer to align. Good place as already in use.
 * Mouselight doesn't have a counterstain. Using flourescent channel to align to Allen atlas all at once.
 * We need a global and local way to do a local alignment.
-* Neuroglancer would send data back to python backend, lacency might be an issue. Local alignments will be more difficult. Do the global first, then do local on only a small part in space. Find a coordinate system that relates to the the images. 
+* Neuroglancer would send data back to python backend, lacency might be an issue. Local alignments will be more difficult. Do the global first, then do local on only a small part in space. Find a coordinate system that relates to the the images.
+* Get a definitive list of steps.
 
 
 ### 11 Mar 2020
