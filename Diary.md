@@ -1,3 +1,10 @@
+### 18 Mar 2020
+* Meeting with Konrad's group and an introduction to Mouselight
+  * Uses undertow - lightweight Jboss java container
+  * RabbitMQ for messaging
+  * Java as programming language
+  * Jogl for graphics library
+
 ### 11 Mar 2020
 * Agenda
 * Recap
