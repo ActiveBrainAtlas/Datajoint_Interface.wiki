@@ -7,12 +7,14 @@
 * Manual: Users can go into the admin interface and create the sections and export into a list of files.
 * Manual: Ed informs users that tifs are ready for the pipeline
 * Manual: User (Beth, Hannah, Ed) determines a "root filepath" and starts the docker
-* Manual (Existing pipeline): User enters in relevant metadata (slice thickness, resolution, stain)
-* Manual (new pipeline): User selects animal from drop down and metadata is automatically filled in.
-* Automatic (existing pipeline): Extract Tiffs from CZI, create viewable thumbnails for each image
-* Automatic (new pipeline): Tiffs and thumbnails are created in previous step
-* Manual (existing pipeline): User creates the sorted_filenames.txt file with built in GUI. (OR pipeline prompts user to find an existing one)
-* Manual (new pipeline): Sections of sorted filenames with appropriate placeholders are created by the user in the admin interface
+  * Manual (Existing pipeline): User enters in relevant metadata (slice thickness, resolution, stain)
+  * Manual (new pipeline): User selects animal from drop down and metadata is automatically filled in.
+* Tiff extraction
+  * Automatic (existing pipeline): Extract Tiffs from CZI, create viewable thumbnails for each image
+  * Automatic (new pipeline): Tiffs and thumbnails are created in previous step
+* Selection of animal and metadata
+  * Manual (existing pipeline): User creates the sorted_filenames.txt file with built in GUI. (OR pipeline prompts user to find an existing one)
+  * Manual (new pipeline): Sections of sorted filenames with appropriate placeholders are created by the user in the admin interface
 * Manual(existing pipeline): User scrolls through thumbnails, can rotate by 90 degree increments (batch or individual) (want rostral=left caudal=right) [10 minutes]
 * Automatic (existing pipeline): linear 8-bit stretch normalization on NTB images. section-to-section alignment script
 * Manual (existing pipeline): User corrects erroneous section-to-section alignments [20 minutes to 1 hour]
