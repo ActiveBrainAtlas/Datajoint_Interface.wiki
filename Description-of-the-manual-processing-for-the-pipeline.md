@@ -12,7 +12,7 @@
 * Tiff extraction
   * Automatic (existing pipeline): Extract Tiffs from CZI, create viewable thumbnails for each image
   * Automatic (new pipeline): Tiffs and thumbnails are created in previous step
-* Selection of animal and metadata
+* Selection of sorted section filenames
   * Manual (existing pipeline): User creates the sorted_filenames.txt file with built in GUI. (OR pipeline prompts user to find an existing one)
   * Manual (new pipeline): Sections of sorted filenames with appropriate placeholders are created by the user in the admin interface
 * Manual(existing pipeline): User scrolls through thumbnails, can rotate by 90 degree increments (batch or individual) (want rostral=left caudal=right) [10 minutes]
