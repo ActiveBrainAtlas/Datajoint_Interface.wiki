@@ -1,8 +1,9 @@
 ### Pipeline process with manual and automatic steps
 * Manual: Hannah scans the slides and places the czi files in birdstore at: /net/birdstore/Active_Atlas_Data/data_root/pipeline_data/PREPID/czi/ 
-* Manual: Hannah contacts Ed, Ed scans CZI directory and metadata is extracted and entered into the database.
-* Manual: Ed contacts Hannah to enter QC info into admin interface: https://activebrainatlas.ucsd.edu/activebrainatlas/admin/
-* Manual: Hannah contacts Ed and informs QC is finished. Ed can then run script to extract good czi files into tif files.
+* Manual -> automatic: Hannah contacts Ed, Ed scans CZI directory and metadata is extracted and entered into the slide and slide_czi_to_tif tables. In the future, Hannah clicks a button on the animal admin page to initiate process.
+* Manual to semi-automatic: Ed contacts Hannah to enter QC info into admin interface: https://activebrainatlas.ucsd.edu/activebrainatlas/admin/ Have a table ready notice and then Hannah can enter QC info.
+* Manual: Hannah contacts Ed and informs QC is finished.
+* Automatic: Conversion into tif on amazon cloud. (POSTIT: look at histograms and the rescaling is performed based on results of histogram)
 * Automatic: Thumbnails are created and links are set up in the admin interface.
 * Manual: Users can go into the admin interface and create the sections and export into a list of files.
 * Manual: Ed informs users that tifs are ready for the pipeline
