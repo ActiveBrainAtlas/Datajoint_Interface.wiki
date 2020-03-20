@@ -1,4 +1,4 @@
-### Pipeline (existing process with manual and automatic steps)
+### Pipeline process with manual and automatic steps
 * Manual: Hannah scans the slides and places the czi files in birdstore at: /net/birdstore/Active_Atlas_Data/data_root/pipeline_data/DK43/czi/ 
 * Manual: Hannah contacts Ed, Ed scans CZI directory and metadata is extracted and entered into the database.
 * Manual: Ed contacts Hannah to enter QC info into admin interface: https://activebrainatlas.ucsd.edu/activebrainatlas/admin/
